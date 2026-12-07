@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editoren
+.idea/
+.vscode/
+*.swp
+*~
+
+# Python in tools/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Photoshop-Zwischendateien, nicht die gelieferten Aktionen und Muster
+*.tmp
+~$*
