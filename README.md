@@ -13,7 +13,9 @@ Photoshop-Aktionen, die ein Foto in ein Comic umwandeln. Grundlage ist die Aktio
 
 ## Voraussetzungen
 
-Photoshop 2027, Dokument im Modus RGB mit 8 Bit/Kanal. Der Filter **Ölfarbe** unter **Filter > Stilisierungsfilter** muss verfügbar sein.
+Photoshop 2027. Das Dokument muss RGB mit 8 Bit/Kanal sein.
+
+Die Aktion ruft **Filter > Stilisierungsfilter > Ölfarbe** mehrfach auf. Dieser Filter ist nicht in jeder Installation und nicht in jedem Dokument vorhanden. Er erscheint nur, wenn eine unterstützte Grafikkarte aktiv ist und unter **Voreinstellungen > Leistung** der Grafikprozessor eingeschaltet ist. Ohne das fehlt der Menüpunkt oder er ist ausgegraut. In CMYK, Graustufen oder bei 16 bzw. 32 Bit/Kanal läuft er ebenfalls nicht. Fehlt Ölfarbe, bleiben die entsprechenden Schritte stehen.
 
 ## Installieren
 
